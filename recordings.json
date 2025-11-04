@@ -1,0 +1,166 @@
+[
+  {
+    "type": "navigate",
+    "url": "https://shehzar-aurangzeb.pages.dev",
+    "timestamp": "2025-11-02T15:14:54.746Z"
+  },
+  {
+    "type": "navigate",
+    "url": "https://shehzar-aurangzeb.pages.dev/",
+    "timestamp": "2025-11-02T15:14:55.205Z"
+  },
+  {
+    "type": "",
+    "selector": "li.navlink.false",
+    "tagName": "LI",
+    "text": "_about me",
+    "value": "",
+    "href": "",
+    "placeholder": "",
+    "coordinates": {
+      "x": 253,
+      "y": 74
+    },
+    "timestamp": 1762096507778
+  },
+  {
+    "type": "",
+    "selector": "li.navlink.false",
+    "tagName": "LI",
+    "text": "_skills",
+    "value": "",
+    "href": "",
+    "placeholder": "",
+    "coordinates": {
+      "x": 457,
+      "y": 77
+    },
+    "timestamp": 1762096521270
+  },
+  {
+    "type": "",
+    "selector": "li.navlink.false",
+    "tagName": "LI",
+    "text": "_projects",
+    "value": "",
+    "href": "",
+    "placeholder": "",
+    "coordinates": {
+      "x": 733,
+      "y": 55
+    },
+    "timestamp": 1762096522120
+  },
+  {
+    "type": "",
+    "selector": "div:nth-of-type(1) > div > div:nth-of-type(2) > button > img",
+    "tagName": "IMG",
+    "text": "",
+    "value": "",
+    "href": "",
+    "placeholder": "",
+    "coordinates": {
+      "x": 477,
+      "y": 363
+    },
+    "timestamp": 1762096523278
+  },
+  {
+    "type": "",
+    "selector": "html > body > div > div:nth-of-type(7) > svg",
+    "tagName": "svg",
+    "text": "",
+    "value": "",
+    "href": "",
+    "placeholder": "",
+    "coordinates": {
+      "x": 1475,
+      "y": 387
+    },
+    "timestamp": 1762096525225
+  },
+  {
+    "type": "",
+    "selector": "html > body > div > div:nth-of-type(7) > svg",
+    "tagName": "svg",
+    "text": "",
+    "value": "",
+    "href": "",
+    "placeholder": "",
+    "coordinates": {
+      "x": 1474,
+      "y": 384
+    },
+    "timestamp": 1762096527697
+  },
+  {
+    "type": "",
+    "selector": "div > div:nth-of-type(2) > div:nth-of-type(2) > svg > path",
+    "tagName": "path",
+    "text": "",
+    "value": "",
+    "href": "",
+    "placeholder": "",
+    "coordinates": {
+      "x": 1487,
+      "y": 25
+    },
+    "timestamp": 1762096529399
+  },
+  {
+    "type": "",
+    "selector": "div:nth-of-type(2) > div > div:nth-of-type(2) > button > img",
+    "tagName": "IMG",
+    "text": "",
+    "value": "",
+    "href": "",
+    "placeholder": "",
+    "coordinates": {
+      "x": 1104,
+      "y": 373
+    },
+    "timestamp": 1762096530404
+  },
+  {
+    "type": "",
+    "selector": "html > body > div > div:nth-of-type(7) > svg",
+    "tagName": "svg",
+    "text": "",
+    "value": "",
+    "href": "",
+    "placeholder": "",
+    "coordinates": {
+      "x": 1485,
+      "y": 403
+    },
+    "timestamp": 1762096532002
+  },
+  {
+    "type": "",
+    "selector": "html > body > div > div:nth-of-type(7) > svg",
+    "tagName": "svg",
+    "text": "",
+    "value": "",
+    "href": "",
+    "placeholder": "",
+    "coordinates": {
+      "x": 1484,
+      "y": 401
+    },
+    "timestamp": 1762096532460
+  },
+  {
+    "type": "",
+    "selector": "body > div > div:nth-of-type(2) > div:nth-of-type(2) > svg",
+    "tagName": "svg",
+    "text": "",
+    "value": "",
+    "href": "",
+    "placeholder": "",
+    "coordinates": {
+      "x": 1493,
+      "y": 26
+    },
+    "timestamp": 1762096533571
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "name": "puppeteer-node",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@browserless.io/browserless": "^2.31.1",
+    "body-parser": "^2.2.0",
+    "chrome-remote-interface": "^0.33.3",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2",
+    "puppeteer": "^24.27.0",
+    "uuid": "^13.0.0",
+    "ws": "^8.18.3"
+  }
+}

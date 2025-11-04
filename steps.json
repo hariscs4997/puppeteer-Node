@@ -1,0 +1,133 @@
+[
+  {
+    "type": "resize",
+    "width": 1280,
+    "height": 800,
+    "ts": 1762181755202
+  },
+  {
+    "type": "focus",
+    "selector": "#my-text-id",
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181757799
+  },
+  {
+    "type": "click",
+    "selector": "#my-text-id",
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181757865
+  },
+  {
+    "type": "fill",
+    "selector": "#my-text-id",
+    "value": "shehzar abbasi",
+    "secure": false,
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181761124
+  },
+  {
+    "type": "focus",
+    "selector": "[name=\"my-textarea\"]",
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181761330
+  },
+  {
+    "type": "click",
+    "selector": "[name=\"my-textarea\"]",
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181761374
+  },
+  {
+    "type": "fill",
+    "selector": "#my-text-id",
+    "value": "shehzar abbasi",
+    "secure": false,
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181761830
+  },
+  {
+    "type": "fill",
+    "selector": "[name=\"my-textarea\"]",
+    "value": "hello world",
+    "secure": false,
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181763905
+  },
+  {
+    "type": "focus",
+    "selector": "#my-check-1",
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181764347
+  },
+  {
+    "type": "click",
+    "selector": "#my-check-1",
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181764423
+  },
+  {
+    "type": "uncheck",
+    "control": "checkbox",
+    "selector": "#my-check-1",
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181764423
+  },
+  {
+    "type": "fill",
+    "selector": "[name=\"my-textarea\"]",
+    "value": "hello world",
+    "secure": false,
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181764848
+  },
+  {
+    "type": "focus",
+    "selector": "#my-check-2",
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181765111
+  },
+  {
+    "type": "click",
+    "selector": "#my-check-2",
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181765175
+  },
+  {
+    "type": "check",
+    "control": "checkbox",
+    "selector": "#my-check-2",
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181765175
+  },
+  {
+    "type": "focus",
+    "selector": "#my-radio-2",
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181766076
+  },
+  {
+    "type": "click",
+    "selector": "#my-radio-2",
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181766140
+  },
+  {
+    "type": "check",
+    "control": "radio",
+    "selector": "#my-radio-2",
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181766140
+  },
+  {
+    "type": "focus",
+    "selector": "main.flex-shrink-2 > div.container > form > div.row > div.col-md-4.py-2:nth-of-type(2) > button.btn.btn-outline-primary",
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181767248
+  },
+  {
+    "type": "submit",
+    "selector": "main.flex-shrink-2 > div.container > form > div.row > div.col-md-4.py-2:nth-of-type(2) > button.btn.btn-outline-primary",
+    "url": "https://www.selenium.dev/selenium/web/web-form.html",
+    "ts": 1762181767314
+  }
+]

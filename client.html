@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <h2>Browser Recorder</h2>
+    <input id="url" placeholder="Enter URL" />
+    <button onclick="start()">Start Recording</button>
+    <button onclick="stop()">Stop Recording</button>
+    <button onclick="replay()">Replay Steps</button>
+    <script>
+      async function start() {
+        const url = document.getElementById('url').value;
+        await fetch('/start-recording', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ url }),
+        });
+      }
+
+      async function stop() {
+        await fetch('/stop-recording', { method: 'POST' });
+      }
+
+      async function replay() {
+        await fetch('/replay', { method: 'POST' });
+      }
+    </script>
+  </body>
+</html>
